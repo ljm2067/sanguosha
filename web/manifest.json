@@ -1,0 +1,18 @@
+{
+  "name": "三国杀",
+  "short_name": "三国杀",
+  "description": "三国杀网页版 · 局域网联机 · 横屏对战",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0F1317",
+  "theme_color": "#0F1317",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%230F1317'/%3E%3Ctext x='256' y='330' font-size='220' font-family='sans-serif' font-weight='bold' fill='%23E8C060' text-anchor='middle'%3E%E6%9D%80%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
